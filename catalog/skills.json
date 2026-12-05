@@ -22,7 +22,7 @@
     "audit_permission_file_write": false,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/skill-auditor/SKILL.md"
+    "path": "skills\\skill-auditor\\SKILL.md"
   },
   {
     "name": "setup-auditor",
@@ -47,7 +47,32 @@
     "audit_permission_file_write": true,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/setup-auditor/SKILL.md"
+    "path": "skills\\setup-auditor\\SKILL.md"
+  },
+  {
+    "name": "mcp-config-guard",
+    "slug": "mcp-config-guard",
+    "description": "Audit MCP client configs (.cursor/mcp.json, .vscode/mcp.json, claude_desktop_config.json) and AI agent rules (AGENTS.md, .cursorrules) for supply-chain, secret-leak, SSRF, and prompt-injection risks.",
+    "short_description": "Static security linter for MCP server configs and AI agent instruction files across 16 rules (MCP001-MCP016).",
+    "why": "Prevent hardcoded API secrets, unpinned npx/uvx supply-chain execution, shell injection, SSRF endpoints, and prompt-injection payloads from entering MCP client configs and agent rule files.",
+    "what": "Provides a zero-dependency security audit workflow backed by CraftCamp1/mcp-config-guard CLI, GitHub Action (SARIF 2.1.0), and pre-commit hook.",
+    "how": "Runs static rule checks (MCP001-MCP016) across JSON/YAML MCP manifests and Markdown agent rules with optional safe --fix auto-remediation and CI annotations.",
+    "results": "Produces severity-ranked findings, SARIF reports for GitHub Code Scanning, and hardened MCP configuration templates.",
+    "version": "1.1.1",
+    "updated": "2026-12-06T00:00:00Z",
+    "jtbd_1": "When auditing .cursor/mcp.json, .vscode/mcp.json, or claude_desktop_config.json before enabling third-party MCP servers.",
+    "jtbd_2": "When adding automated SARIF security scanning for MCP configs and AGENTS.md rules in GitHub Actions or pre-commit.",
+    "jtbd_3": "When hardening stdio and Streamable HTTP MCP server configurations against unpinned package execution and credential exposure.",
+    "audit_kind": "auditor",
+    "audit_author": "CraftCamp1",
+    "audit_category": "Security",
+    "audit_trust_score": 95,
+    "audit_last_audited": "2026-12-06",
+    "audit_permission_file_read": true,
+    "audit_permission_file_write": false,
+    "audit_permission_network": false,
+    "audit_permission_shell": true,
+    "path": "skills\\mcp-config-guard\\SKILL.md"
   },
   {
     "name": "credential-scanner",
@@ -72,7 +97,7 @@
     "audit_permission_file_write": false,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/credential-scanner/SKILL.md"
+    "path": "skills\\credential-scanner\\SKILL.md"
   },
   {
     "name": "prompt-guard",
@@ -97,7 +122,7 @@
     "audit_permission_file_write": false,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/prompt-guard/SKILL.md"
+    "path": "skills\\prompt-guard\\SKILL.md"
   },
   {
     "name": "skill-vetter",
@@ -122,7 +147,7 @@
     "audit_permission_file_write": false,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/skill-vetter/SKILL.md"
+    "path": "skills\\skill-vetter\\SKILL.md"
   },
   {
     "name": "incident-responder",
@@ -147,7 +172,7 @@
     "audit_permission_file_write": true,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/incident-responder/SKILL.md"
+    "path": "skills\\incident-responder\\SKILL.md"
   },
   {
     "name": "permission-auditor",
@@ -172,7 +197,7 @@
     "audit_permission_file_write": false,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/permission-auditor/SKILL.md"
+    "path": "skills\\permission-auditor\\SKILL.md"
   },
   {
     "name": "skill-guard",
@@ -197,7 +222,7 @@
     "audit_permission_file_write": false,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/skill-guard/SKILL.md"
+    "path": "skills\\skill-guard\\SKILL.md"
   },
   {
     "name": "config-hardener",
@@ -222,7 +247,7 @@
     "audit_permission_file_write": true,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/config-hardener/SKILL.md"
+    "path": "skills\\config-hardener\\SKILL.md"
   },
   {
     "name": "network-watcher",
@@ -247,7 +272,7 @@
     "audit_permission_file_write": false,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/network-watcher/SKILL.md"
+    "path": "skills\\network-watcher\\SKILL.md"
   },
   {
     "name": "sandbox-guard",
@@ -272,7 +297,7 @@
     "audit_permission_file_write": true,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/sandbox-guard/SKILL.md"
+    "path": "skills\\sandbox-guard\\SKILL.md"
   },
   {
     "name": "output-sanitizer",
@@ -297,7 +322,7 @@
     "audit_permission_file_write": false,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/output-sanitizer/SKILL.md"
+    "path": "skills\\output-sanitizer\\SKILL.md"
   },
   {
     "name": "dependency-auditor",
@@ -322,6 +347,6 @@
     "audit_permission_file_write": false,
     "audit_permission_network": false,
     "audit_permission_shell": false,
-    "path": "skills/dependency-auditor/SKILL.md"
+    "path": "skills\\dependency-auditor\\SKILL.md"
   }
 ]
